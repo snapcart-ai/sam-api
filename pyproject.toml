@@ -1,0 +1,16 @@
+[project]
+name = "sam-api"
+version = "0.1.0"
+description = "FastAPI backend for SAM-Bench benchmark and evaluation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+line_length = 100
